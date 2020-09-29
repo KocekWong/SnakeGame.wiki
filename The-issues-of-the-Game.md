@@ -5,5 +5,5 @@ Issues discovered
 
 Missing Part
 - The Snake does not have any food
-- The snake does not increase the size.
+- The snake should increase the size by eating the food(which it does not have).
 - The Snake does not die by hitting itself.
