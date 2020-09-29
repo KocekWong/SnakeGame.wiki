@@ -4,4 +4,5 @@ Issues discovered
 - No food or items provided for the snake.
 - The snake cannot increase its size when eating the food or items.
 - the snake unable to hit itself and hit the wall.
+- the snake unable to reach the end of the command prompt.
 
